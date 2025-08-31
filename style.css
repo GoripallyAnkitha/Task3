@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+header {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+section {
+  margin: 20px 0;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ---------------- Responsive Section ---------------- */
+.container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.box {
+  flex: 1;
+  min-width: 100px;
+  background: #e0e0e0;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  body { font-size: 16px; }
+  .container { flex-direction: column; }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+  body { font-size: 18px; }
+}
+@media (min-width: 1201px) {
+  body { font-size: 20px; }
+}
+
+/* ---------------- Quiz Section ---------------- */
+.question { margin-bottom: 15px; }
+.result { font-weight: bold; margin-top: 15px; color: green; }
+
+/* ---------------- Carousel Section ---------------- */
+.carousel {
+  position: relative;
+  display: inline-block;
+}
+.carousel img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.carousel .prev { left: 10px; }
+.carousel .next { right: 10px; }
+
+/* ---------------- API Section ---------------- */
+.api p {
+  font-size: 18px;
+  margin: 10px 0;
+}
